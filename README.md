@@ -20,5 +20,5 @@ Supabase → Table Editor → `results` (one row per submission, with each answe
 ## Notes
 - Answers are checked in the browser, so a determined student could tamper with a score. Fine for homework and practice; not for exams.
 - Open-writing exercises (1A 2d, 1B 2e) are saved but not scored.
-- Listening: tracks 1.1 and 1.2 are in `audio/`. For new tracks, add the mp3 and set `src:'audio/X.mp3'` on the part in `index.html`.
+- Listening: tracks 1.1 and 1.2 are `1.1.mp3` and `1.2.mp3` in the main folder. For new tracks, add the mp3 and set `src:'X.mp3'` on the part in `index.html`.
 - To add a unit: add an object to the `U` array in `index.html` and add its code to the `unit` check in `supabase.sql`.
