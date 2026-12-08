@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>English File Workbook – Units 1A & 1B</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#2b2f33;--mut:#8a9097;--band:#dfe6ec;--box:#e8eef4;--badge:#585d64;--acc:#2c7fb0;--good:#1e8e4e;--bad:#c8372d;--bg:#fff;--line:#c9d1d9}
+@media(prefers-color-scheme:dark){:root{--ink:#e6e9ec;--mut:#9aa1a8;--band:#2a3239;--box:#262d34;--badge:#4a5057;--acc:#5aa9d6;--good:#4cc183;--bad:#f0746b;--bg:#181c20;--line:#3a434b}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 17px/1.45 'Source Sans 3',system-ui,sans-serif}
+.who{display:flex;gap:8px;flex-wrap:wrap;align-items:center;padding:10px 16px;background:var(--box);position:sticky;top:0;z-index:5}
+.who input{flex:1 1 140px;min-width:0}
+.tabs{display:flex;gap:6px}
+.tabs button{font:700 17px inherit;font-family:inherit;padding:8px 18px;border:0;border-radius:6px;background:var(--badge);color:#fff;cursor:pointer}
+.tabs button[aria-selected=true]{background:var(--acc)}
+input,textarea,select{font:inherit;color:inherit;background:var(--bg);border:0;border-bottom:1.5px solid var(--ink);border-radius:0;padding:4px 6px;min-height:36px}
+.who input{border:1.5px solid var(--line);border-radius:6px}
+input:focus,textarea:focus,select:focus,button:focus-visible{outline:3px solid var(--acc);outline-offset:1px}
+.banner{position:relative;overflow:hidden;padding:18px 20px 14px;background:linear-gradient(100deg,var(--band),transparent 75%),conic-gradient(from 195deg at 0 100%,#b9c6d2,#e9eef3,#b9c6d2,#e9eef3,#b9c6d2);color:var(--mut)}
+@media(prefers-color-scheme:dark){.banner{background:var(--band)}}
+.banner .no{position:absolute;left:8px;top:-14px;font:800 120px/1 'Source Sans 3';color:rgba(255,255,255,.75);letter-spacing:-6px}
+.banner h1{position:relative;margin:0 0 0 118px;font:300 clamp(24px,5vw,38px)/1.1 'Source Sans 3';color:#80868d}
+.banner q{position:relative;display:block;margin:6px 0 0 118px;font-size:14px;quotes:none;max-width:420px}
+.tags{display:flex;flex-wrap:wrap;gap:6px;padding:10px 16px;background:var(--band)}
+.bd{background:var(--badge);color:#fff;font-size:14px;padding:2px 8px}.bd b{margin-right:6px}
+.page{padding:8px 16px 24px;max-width:1040px;margin:auto}
+@media(min-width:900px){.page{column-count:2;column-gap:44px}}
+.sec{break-inside:auto}
+.sec h2{font:400 22px/1.2 inherit;font-family:inherit;margin:22px 0 10px}
+.sec h2 i{font-style:normal;color:var(--mut);font-weight:600;margin-right:8px}
+.part{break-inside:avoid;margin-bottom:18px}
+.ph{display:flex;gap:10px;font-weight:600;margin-bottom:8px}.lt{color:var(--mut);font-weight:700}
+.r{display:flex;gap:8px;align-items:center;flex-wrap:wrap;margin:6px 0}
+.r2{display:flex;gap:8px;margin:8px 0}.f{flex:1;min-width:0}.q{font-size:15px;color:var(--mut)}
+.n{color:var(--mut);font-weight:700;min-width:1.4em}
+.bx{background:var(--box);padding:8px 12px;flex:1;min-width:0}.ln{margin:2px 0}.sp{margin-right:8px;color:var(--mut)}
+.w{min-width:5.5em}.pre{font-weight:700;min-width:3.4em}
+.mt{display:grid;grid-template-columns:1fr 1fr;gap:8px 18px}.mt ul{list-style:none;margin:0;padding:0;font-size:15px}.mt li b{color:var(--mut);margin-right:6px}
+.bank{border:1.5px solid var(--ink);padding:6px 10px;margin:0 0 10px;font-size:15px}
+.ch{display:inline-flex;flex-wrap:wrap;gap:6px}
+.ch button{font:inherit;padding:4px 12px;min-height:38px;background:var(--bg);color:inherit;border:1.5px solid var(--line);border-radius:20px;cursor:pointer}
+.ch button.on{border-color:var(--acc);background:var(--acc);color:#fff}
+.ex{pointer-events:none;opacity:.7}input.ex{border-bottom-style:dashed}
+input.wide,textarea{width:100%}textarea{border:1.5px solid var(--line);border-radius:6px}
+.good{border-color:var(--good)!important;color:var(--good)}input.good,select.good{background:rgba(30,142,78,.12)}
+.bad{border-color:var(--bad)!important}input.bad,select.bad{background:rgba(200,55,45,.12)}
+.ch.good button.on{background:var(--good)}.ch.bad button.on{background:var(--bad)}
+.ck{display:flex;align-items:center;gap:12px;margin-top:8px}.res{font-weight:700}
+.btn{font:700 16px inherit;font-family:inherit;background:var(--acc);color:#fff;border:0;border-radius:6px;padding:8px 18px;min-height:40px;cursor:pointer}
+.btn.alt{background:var(--badge)}.btn:disabled{opacity:.5}
+.note{background:var(--box);padding:10px 12px;color:var(--mut);font-size:15px}
+.done{column-span:all;border-top:2px solid var(--line);margin-top:20px;padding-top:16px;display:flex;gap:14px;align-items:center;flex-wrap:wrap}
+.msg{font-weight:600}
+@media(prefers-reduced-motion:no-preference){.btn,.ch button{transition:background .15s}}
+</style>
+</head>
+<body>
+<div class="who">
+  <input id="nm" placeholder="Your name" autocomplete="name" aria-label="Your name">
+  <input id="cl" placeholder="Class code" aria-label="Class code">
+  <div class="tabs" role="tablist"></div>
+</div>
+<div id="app"></div>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4/dist/umd/supabase.js"></script>
+<script src="config.js"></script>
+<script>
+const $=(s,e=document)=>e.querySelector(s),E=s=>s.replace(/&/g,'&amp;').replace(/</g,'&lt;');
+const N=s=>String(s||'').toLowerCase().replace(/[’‘]/g,"'").replace(/\b(it|he|she|what|that|there|who)'s\b/g,'$1 is').replace(/\bi'm\b/g,'i am').replace(/\b(you|we|they)'re\b/g,'$1 are').replace(/n't\b/g,' not').replace(/[^a-z0-9 ]/g,'').replace(/\s+/g,' ').trim();
+const OK=(v,a)=>a.split('|').some(x=>N(x)===N(v));
+const V=el=>el.classList.contains('ch')?(el.dataset.v||''):el.value;
+const C=window.APP_CONFIG||{},sb=(C.SUPABASE_URL&&window.supabase)?window.supabase.createClient(C.SUPABASE_URL,C.SUPABASE_ANON_KEY):null;
+const attempts={};
+
+/* ---------- CONTENT ----------  [word|alt] = blank · [=word] = example · A/B lines = conversation */
+const U=[{id:'1A',title:'Are you? Can you? Do you? Did you?',quote:'Sometimes questions are more important than answers. – Nancy Willard',tags:[['G','word order in questions'],['V','common verb phrases'],['P','the alphabet']],secs:[
+{n:1,k:'VOCABULARY',sub:'common verb phrases',parts:[
+ {t:'Match verbs 1–9 to the nouns.',type:'match',opts:['a movie, a TV series','in a house, with friends','an email, a magazine','two sisters, a pet','to the movies, on vacation','yoga, karate','a foreign language, English','dance music, R&B','in Toronto, Canada, in 1997'],items:[['be born','i',1],['do','f'],['listen to','h'],['read','c'],['speak','g'],['live','b'],['watch','a'],['go','e'],['have','d']]},
+ {t:'Complete the conversations with the missing word.',type:'fill',h:1,items:[
+  'A What time do you usually go to [=bed]?\nB At about 10:30, and I get up at 7:00.','A What did you [do] last weekend?\nB I went to the movies with some friends.','A Do you play any [sports|sport]?\nB Yes, I play tennis and basketball.','A What kind of [music] do you listen to?\nB I love pop and rock.','A What do you usually have for [lunch]?\nB Usually just a sandwich and some potato chips.','A Do you have any [pets|pet]?\nB Yes, we have two cats.','A Where do you [live]?\nB In a small apartment near the train station.','A Where did you [learn|study] English before?\nB At school.','A What does your father [do]?\nB He\'s a teacher.','A Where were you [born]?\nB In the US, in 1998. My mom is Mexican.']}]},
+{n:2,k:'GRAMMAR',sub:'word order in questions',parts:[
+ {t:'Tap the correct form.',type:'choice',items:[['',['Does your sister have','Your sister has'],0,'a job?',1],['Hello,',['I can','can I'],1,'help you?'],['Where',['were you','you were'],0,'born?'],['',['Do the children want','Want the children'],0,'a drink?'],['',['Did you see','Saw you'],0,'the soccer game on TV last night?'],['What',['does do your boyfriend','does your boyfriend do'],1,'?'],['Where',['she learned','did she learn'],1,'to speak English?'],['What time',['do you get up','get you up'],0,'in the morning?']]},
+ {t:'Re-order the words to make questions.',type:'text',items:[['do / do / parents / what / your','What do your parents do?',1],['girlfriend / student / is / a / your','Is your girlfriend a student?'],['what / on / you / do / the / weekend / do','What do you do on the weekend?'],['out / how / you / go / often / do','How often do you go out?'],['did / go / last / where / you / Saturday','Where did you go last Saturday?'],['a / did / time / nice / you / have','Did you have a nice time?']]},
+ {t:'Write questions in the simple present or past.',type:'fill',items:['Where [=do you live]? (you / live)','What [did you do last night]? (you / do last night)','What [TV shows do you watch]? (TV shows / you / watch)','When [is your birthday]? (your birthday)','Where [are you from]? (you / from)','Where [did you go on vacation last year]? (you / go / on vacation last year)','What kind of books [do you read]? (you / read)']},
+ {t:'Answer the questions in c about you. (not scored)',type:'open',n:7}]},
+{n:3,k:'PRONUNCIATION',sub:'the alphabet',parts:[
+ {t:'Tap the letter with a different vowel sound.',type:'choice',items:[['train',['A','K','E'],2,'',1],['tree',['G','V','R'],2],['egg',['N','B','F'],1],['train',['H','P','J'],1],['egg',['X','S','K'],2],['tree',['M','C','D'],0],['boot',['Q','I','U'],1]]},
+ {t:'Listen and check. Then listen again and repeat the letters.',type:'note',audio:'1.1',src:'audio/1.1.mp3'},
+ {t:'Complete the alphabet quiz. Which letter sounds like…? (A I O P U Y)',type:'fill',nonum:1,items:['1 my [=I]','2 play [A]','3 you [U]','4 see [C|P]','5 go [O]','6 why [Y]']}]}]},
+{id:'1B',title:'The perfect date?',quote:'Every love story is beautiful, but ours is my favorite. – Unknown',tags:[['G','simple present'],['V','describing people: appearance and personality'],['P','final -s and -es']],secs:[
+{n:1,k:'VOCABULARY',sub:'describing people',parts:[
+ {t:'Tap the word that can\'t be used with the bold noun.',type:'choice',items:[['hair',['red','curly','straight','tall'],3,'',1],['eyes',['blonde','big','blue','brown'],0],['man',['thin','short','long','overweight'],2],['woman',['medium height','slim','beautiful','handsome'],3]]},
+ {t:'Order the letters to make words that complete the sentences.',type:'fill',items:['Thanks for paying for dinner. That was very [=generous] (enersuog).','Sarah\'s really [funny] (nynfu). She makes me laugh.','Sam\'s very [friendly] (rdfylnei). Everybody likes him.','John never does his homework. He\'s very [lazy] (alzy).','Imogen is a [smart] (artms) girl. She\'ll do well on her exams.','That was a very [unkind] (dinukn) thing to say.','David is very intelligent, but sometimes he says really [stupid] (updits) things.','Paula is really [shy] (hsy). She doesn\'t like meeting new people.','Laura\'s usually very [quiet] (iuetq). She doesn\'t talk very much.']},
+ {t:'Complete the sentences. (The first letter is a hint.)',type:'fill',h:1,items:['Does your boyfriend have brown or [=blue] eyes?','Tanya\'s dad doesn\'t have any hair. He\'s [bald].','Jamie\'s new girlfriend is really [extroverted]. She loves meeting new people.','My dad never shaves. He has a [beard] and a [mustache|moustache].','What does your sister look [like]? Is she tall and blonde, too?','When Jake was young, he was very [thin], but now he\'s a little [overweight].','My dad\'s really [hardworking|hard working]. He starts work at 7:00 and gets home at 6:00.','I\'m not [like] my sister. I don\'t say much, but she\'s very [talkative]. In fact, she never stops talking.','George is a very [serious] student. He works hard and wants to do well.','Dan is really [cheap]. He never pays for anything.']}]},
+{n:2,k:'GRAMMAR',sub:'simple present',parts:[
+ {t:'Complete the conversation with the simple present form of the verbs in parentheses.',type:'fill',items:['A [=Do] your parents [=live] together? (live)\nB No, they don\'t. They\'re divorced now.','A [Does] Louisa [want] to marry her boyfriend? (want)\nB Maybe in a few years.','A What\'s the weather like where you live?\nB It rains a lot in the winter, but it [doesn\'t] often [rain] in the summer. (not rain)','A What does José do in the evenings?\nB He [watches] a lot of TV. (watch)','A [Does] your sister [speak] Spanish? (speak)\nB No, but she speaks English and Italian.','A [Do] you [work] Monday to Friday? (work)\nB Yes, and I usually work on Saturdays, too.','A How often do you play tennis in the winter?\nB We [don\'t] [play] very often because it\'s cold and wet. (not play)','A Does your sister like living in Brazil?\nB Yes, she [loves] it. (love)']},
+ {t:'Rewrite the sentences with the words in parentheses in the correct place. Use contractions where possible.',type:'text',items:[['My dad lives alone and he does not go out. (often)','My dad lives alone and he doesn\'t often go out.',1],['You are too old to get married. (never)','You\'re never too old to get married.'],['Candice sees her boyfriend. (every day)','Candice sees her boyfriend every day.'],['Alice meets people on the internet. (sometimes)','Alice sometimes meets people on the internet.'],['It is fun to go on a date. (always)','It\'s always fun to go on a date.'],['I see my wife these days. (hardly ever)','I hardly ever see my wife these days.'],['I go out during the week. (never)','I never go out during the week.']]},
+ {t:'Complete the text with the correct form of the words from the list.',type:'fill',nonum:1,bank:'earn · get along · invite · live · not come · not like · prefer · share · study · want · not see · work',items:['<b>My best friend Tabitha.</b> I am very different from my best friend, Tabitha. Tabitha [=works] as a vet, and she [earns] a lot of money. I\'m a student, and I [study] music in college. I [want] to be a music teacher. Tabitha [lives] in a small house in the country, and I [share] an apartment with some friends in the city. We often [invite] friends for dinner, but Tabitha [doesn\'t come]. She\'s really shy, so she [doesn\'t like] being with other people. I\'m very extroverted, so I [prefer] to be in a group. I [don\'t see] Tabitha very often because she\'s usually busy. But when we\'re together, we always [get along] really well. Some people say that opposites attract, and for me and my best friend, it\'s true.']},
+ {t:'Write questions about you and your best friend, Anna.',type:'text',nonum:1,items:[['1a What / you / do?','What do you do?',1],['1b What / Anna / do?','What does Anna do?',1],['2a Where / you / live?','Where do you live?'],['2b Where / Anna / live?','Where does Anna live?'],['3a Who / you live / with?','Who do you live with?'],['3b Who / Anna / live with?','Who does Anna live with?'],['4a you / like going to parties?','Do you like going to parties?'],['4b Anna / like going to parties?','Does Anna like going to parties?'],['5a you / be shy or extroverted?','Are you shy or extroverted?'],['5b Anna / be shy or extroverted?','Is Anna shy or extroverted?']]},
+ {t:'Think about a good friend. Write a paragraph about the differences between you. Use the text in c and the questions in d to help you. (not scored)',type:'open',n:8}]},
+{n:3,k:'PRONUNCIATION',sub:'final -s and -es',parts:[
+ {t:'Tap the verb with a different final sound.',type:'choice',items:[['snake /s/',['works','laughs','watches'],2,'',1],['snake /s/',['lives','thinks','drinks'],0],['zebra /z/',['knows','rains','likes'],2],['zebra /z/',['runs','starts','goes'],1],['/ɪz/',['leaves','dresses','washes'],0],['/ɪz/',['teaches','cooks','uses'],1]]},
+ {t:'Listen and check. Then listen again and repeat the words.',type:'note',audio:'1.2',src:'audio/1.2.mp3'}]}]}];
+
+/* ---------- RENDER ---------- */
+const num=(p,i)=>p.nonum?'':`<span class="n">${i+1}</span>`;
+function fillHTML(s,key,h){let b=0;return s.split('\n').map(l=>{const m=/^([AB]) /.exec(l);if(m)l=l.slice(2);
+ return `<div class="ln">${m?`<b class="sp">${m[1]}</b>`:''}${l.replace(/(<b>.*?<\/b>)|([^<]+)/g,(x,tag,txt)=>tag||E(txt).replace(/\[(=?)([^\]]+)\]/g,(_,eq,a)=>{const w=Math.max(5,Math.max(...a.split('|').map(z=>z.length))+2);
+  return eq?`<input class="ex" disabled value="${a.split('|')[0]}" style="width:${w}ch" aria-label="example">`:`<input data-k="${key}-${b++}" data-a="${a}" placeholder="${h?a[0]+'…':''}" style="width:${w}ch;max-width:100%" autocomplete="off" autocapitalize="none" spellcheck="false" aria-label="answer">`}))}</div>`}).join('')}
+const R={
+ match:(p,id)=>`<div class="mt"><div>${p.items.map(([l,a,ex],i)=>`<div class="r"><span class="n">${i+1}</span><span class="w">${l}</span>${ex?`<select class="ex" disabled><option>${a}</option></select>`:`<select data-k="${id}-${i}" data-a="${a}" aria-label="${l}"><option value="">–</option>${[...'abcdefghi'].map(c=>`<option>${c}</option>`).join('')}</select>`}</div>`).join('')}</div><ul>${p.opts.map((o,i)=>`<li><b>${'abcdefghi'[i]}</b>${o}</li>`).join('')}</ul></div>`,
+ choice:(p,id)=>p.items.map(([pre,o,a,post,ex],i)=>`<div class="r"><span class="n">${i+1}</span>${pre?`<span class="pre">${pre}</span>`:''}<span class="ch${ex?' ex':''}" ${ex?`data-v="${o[a]}"`:`data-k="${id}-${i}" data-a="${o[a]}"`}>${o.map(x=>`<button type="button"${ex&&x==o[a]?' class="on"':''}>${x}</button>`).join('')}</span>${post||''}</div>`).join(''),
+ text:(p,id)=>p.items.map(([q,a,ex],i)=>`<div class="r2">${num(p,i)}<div class="f"><div class="q">${q}</div>${ex?`<input class="ex wide" disabled value="${a}">`:`<input class="wide" data-k="${id}-${i}" data-a="${a}" autocomplete="off" autocapitalize="sentences" spellcheck="false" aria-label="${q}">`}</div></div>`).join(''),
+ fill:(p,id)=>(p.bank?`<div class="bank">${p.bank}</div>`:'')+p.items.map((s,i)=>`<div class="r2">${num(p,i)}<div class="bx">${fillHTML(s,id+'-'+i,p.h)}</div></div>`).join(''),
+ open:(p,id)=>`<textarea data-o="${id}" rows="${p.n}" aria-label="Your answer"></textarea>`,
+ note:p=>p.src?`<div class="note">🎧 Track ${p.audio}<audio controls preload="metadata" src="${p.src}" style="width:100%;margin-top:6px"></audio></div>`:`<div class="note">🎧 Audio ${p.audio} will be added soon.</div>`};
+const sec=(s,u,si)=>`<section class="sec"><h2><i>${s.n}</i><b>${s.k}</b> ${s.sub}</h2>${s.parts.map((p,pi)=>{const id=`${u}${si}${pi}`;
+ return `<div class="part"><div class="ph"><span class="lt">${'abcde'[pi]}</span><span>${p.t}</span></div>${R[p.type](p,id)}${/note|open/.test(p.type)?'':'<div class="ck"><button class="btn alt" type="button" data-ck>Check</button><span class="res"></span></div>'}</div>`}).join('')}</section>`;
+$('#app').innerHTML=U.map((u,i)=>`<main id="u${u.id}" ${i?'hidden':''}><div class="banner"><span class="no">${u.id}</span><h1>${u.title}</h1><q>${u.quote}</q></div><div class="tags">${u.tags.map(([g,t])=>`<span class="bd"><b>${g}</b>${t}</span>`).join('')}</div><div class="page">${u.secs.map((s,si)=>sec(s,u.id,si)).join('')}<div class="done"><button class="btn" type="button" data-sub="${u.id}">Submit ${u.id} score</button><span class="msg" aria-live="polite"></span></div></div></main>`).join('');
+$('.tabs').innerHTML=U.map((u,i)=>`<button role="tab" aria-selected="${!i}" data-t="${u.id}">${u.id}</button>`).join('');
+
+/* ---------- BEHAVIOUR ---------- */
+const grade=(root,mark)=>{let s=0,t=0;root.querySelectorAll('[data-a]').forEach(el=>{const g=OK(V(el),el.dataset.a);t++;s+=g;if(mark){el.classList.toggle('good',g);el.classList.toggle('bad',!g)}});return[s,t]};
+document.addEventListener('click',async e=>{
+ const t=e.target.closest('[data-t]');if(t){document.querySelectorAll('main').forEach(m=>m.hidden=m.id!=='u'+t.dataset.t);document.querySelectorAll('.tabs button').forEach(b=>b.setAttribute('aria-selected',b===t));scrollTo(0,0);return}
+ const c=e.target.closest('.ch button');if(c){const g=c.parentNode;if(g.classList.contains('ex'))return;g.dataset.v=c.textContent;g.querySelectorAll('button').forEach(b=>b.classList.toggle('on',b===c));g.classList.remove('good','bad');return}
+ const k=e.target.closest('[data-ck]');if(k){const p=k.closest('.part'),[s,t]=grade(p,true),u=k.closest('main').id.slice(1);attempts[u]=(attempts[u]||0)+1;p.querySelector('.res').textContent=`${s} / ${t}`;return}
+ const b=e.target.closest('[data-sub]');if(b)submit(b);
+});
+document.addEventListener('input',e=>e.target.classList.remove('good','bad'));
+document.addEventListener('change',e=>e.target.classList.remove('good','bad'));
+['nm','cl'].forEach(i=>{$('#'+i).value=localStorage.getItem('afe_'+i)||'';$('#'+i).addEventListener('input',e=>localStorage.setItem('afe_'+i,e.target.value))});
+async function submit(btn){
+ const u=btn.dataset.sub,root=$('#u'+u),msg=$('.msg',root),name=$('#nm').value.trim(),cls=$('#cl').value.trim();
+ if(!name||!cls){msg.textContent='Enter your name and class code at the top first.';$('#nm').focus();return}
+ const[score,total]=grade(root,true),answers={};
+ root.querySelectorAll('[data-k]').forEach(el=>answers[el.dataset.k]=V(el));root.querySelectorAll('[data-o]').forEach(el=>answers['open-'+el.dataset.o]=el.value);
+ btn.disabled=true;msg.textContent='Sending…';
+ try{if(!sb)throw new Error('Supabase is not set up yet (see config.js).');
+  const{error}=await sb.from('results').insert({student_name:name,class_code:cls,unit:u,score,total,attempts:attempts[u]||0,answers});if(error)throw error;
+  msg.textContent=`Submitted. Your score: ${score} / ${total}.`;
+ }catch(err){btn.disabled=false;msg.textContent=`Could not submit: ${err.message}. Your score is ${score} / ${total}. Try again.`}}
+</script>
+</body>
+</html>
