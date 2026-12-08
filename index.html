@@ -14,7 +14,7 @@
 body{margin:0;background:var(--bg);color:var(--ink);font:400 17px/1.45 'Source Sans 3',system-ui,sans-serif}
 .who{display:flex;gap:8px;flex-wrap:wrap;align-items:center;padding:10px 16px;background:var(--box);position:sticky;top:0;z-index:5}
 .who input{flex:1 1 140px;min-width:0}
-.tabs{display:flex;gap:6px}
+.tabs{display:flex;gap:6px}.tabs[hidden]{display:none}
 .tabs button{font:700 17px inherit;font-family:inherit;padding:8px 18px;border:0;border-radius:6px;background:var(--badge);color:#fff;cursor:pointer}
 .tabs button[aria-selected=true]{background:var(--acc)}
 input,textarea,select{font:inherit;color:inherit;background:var(--bg);border:0;border-bottom:1.5px solid var(--ink);border-radius:0;padding:4px 6px;min-height:36px}
@@ -149,7 +149,10 @@ const R={
 const sec=(s,u,si)=>`<section class="sec"><h2><i>${s.n}</i><b>${s.k}</b> ${s.sub}</h2>${s.parts.map((p,pi)=>{const id=`${u}${si}${pi}`;
  return `<div class="part"><div class="ph"><span class="lt">${'abcde'[pi]}</span><span>${p.t}</span></div>${p.fig?`<img class="fig" src="${IMG[p.fig]}" alt="">`:''}${R[p.type](p,id)}${/note|open/.test(p.type)?'':'<div class="ck"><button class="btn alt" type="button" data-ck>Check</button><span class="res"></span></div>'}</div>`}).join('')}</section>`;
 $('#app').innerHTML=U.map((u,i)=>`<main id="u${u.id}" ${i?'hidden':''}><div class="banner">${u.ep?'<small class="ep">EPISODE</small>':''}<span class="no">${u.no||u.id}</span><h1>${u.title}</h1><q>${u.quote}</q></div><div class="tags">${u.tags.map(([g,t])=>`<span class="bd">${g?`<b>${g}</b>`:''}${t}</span>`).join('')}</div><div class="page">${u.secs.map((s,si)=>sec(s,u.id,si)).join('')}<div class="done"><button class="btn" type="button" data-sub="${u.id}">Submit ${u.id} score</button><span class="msg" aria-live="polite"></span></div></div></main>`).join('');
-$('.tabs').innerHTML=U.map((u,i)=>`<button role="tab" aria-selected="${!i}" data-t="${u.id}">${u.id}</button>`).join('');
+function route(){const want=location.hash.slice(1).toUpperCase().split(',').map(x=>x.trim());let ids=U.map(u=>u.id).filter(id=>want.includes(id));if(!ids.length)ids=U.map(u=>u.id);
+ $('.tabs').innerHTML=ids.map((id,i)=>`<button role="tab" aria-selected="${!i}" data-t="${id}">${id}</button>`).join('');$('.tabs').hidden=ids.length<2;
+ document.querySelectorAll('main').forEach(m=>m.hidden=m.id.slice(1)!==ids[0]);scrollTo(0,0)}
+route();addEventListener('hashchange',route);
 
 /* ---------- BEHAVIOUR ---------- */
 const grade=(root,mark)=>{let s=0,t=0;root.querySelectorAll('[data-a]').forEach(el=>{const g=OK(V(el),el.dataset.a);t++;s+=g;if(mark){el.classList.toggle('good',g);el.classList.toggle('bad',!g)}});return[s,t]};
